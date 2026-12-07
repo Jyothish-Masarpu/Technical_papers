@@ -131,14 +131,13 @@ Variables declared inside a function cannot be accessed outside that function.
 - `let` and `const` have block scope.
 
 ```javascript
-function calculateTotal() {
-    const price = 500;
-    console.log(price);
+function checkScope() {
+  if (true) {
+    var message = "I leak out of blocks!";
+  }
+  // Accessible here because 'var' is scoped to checkScope()
+  console.log(message); // "I leak out of blocks!"
 }
-
-calculateTotal();
-
-// console.log(price); // ReferenceError
 ```
 
 ### Block Scope
