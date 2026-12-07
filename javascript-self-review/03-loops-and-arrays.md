@@ -206,6 +206,54 @@ Mango
 
 **Mutable:** Yes. It modifies the original array.
 
+### Array.shift()
+
+The `shift()` method removes the first element from an array and returns the removed element.
+
+**Example:**
+
+```javascript
+const fruits = ["Apple", "Banana", "Mango", "Orange"];
+
+const removedFruit = fruits.shift();
+
+console.log("Removed fruit:", removedFruit);
+console.log("Updated array:", fruits);
+```
+
+**Output:**
+
+```text
+Removed fruit: Apple
+Updated array: [ 'Banana', 'Mango', 'Orange' ]
+```
+
+**Note:** `shift()` removes the first element and modifies the original array (mutable).
+
+### Array.unshift()
+
+The `unshift()` method adds one or more elements to the beginning of an array and returns the new length of the array.
+
+**Example:**
+
+```javascript
+const fruits = ["Banana", "Mango", "Orange"];
+
+const newLength = fruits.unshift("Apple");
+
+console.log("New array length:", newLength);
+console.log("Updated array:", fruits);
+```
+
+**Output:**
+
+```text
+New array length: 4
+Updated array: [ 'Apple', 'Banana', 'Mango', 'Orange' ]
+```
+
+**Note:** `unshift()` adds elements at the beginning and modifies the original array (mutable).
+
 #### Array.concat()
 
 The `concat()` method combines two or more arrays and returns a new array.
