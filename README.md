@@ -10,6 +10,8 @@ Technical_papers/
 ├── AMA's/
 ├── Cheat_sheets/
 ├── SQL_Concepts_Technical_Paper/
+├── javascript-self-review/
+├── asynchronous-javascript/
 ├── Full_text_search.md
 ├── HTML_CSS_TechnicalPaper.md
 └── README.md
