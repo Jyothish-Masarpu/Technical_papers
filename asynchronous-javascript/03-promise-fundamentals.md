@@ -27,7 +27,7 @@ const myPromise = new Promise((resolve, reject) => {
     // Perform an operation
 
     resolve(value); // On success
-    reject(error);  // On failure
+    // reject(error); // On failure
 });
 ```
 
@@ -37,6 +37,8 @@ It receives two arguments:
 
 - `resolve`: Used to fulfill the Promise with a value.
 - `reject`: Used to reject the Promise with a reason or error.
+
+Normally, we call either `resolve()` or `reject()` depending on the outcome of the operation. Once the Promise is settled, its state cannot change.
 
 ### Example: Payment Processing
 
@@ -151,10 +153,13 @@ fetch("https://jsonplaceholder.typicode.com/users/1")
 
 - `fetch()` sends a request to the given URL and returns a Promise.
 - The first `.then()` receives the response and converts it into JSON.
+- `response.json()` also returns a Promise.
 - The next `.then()` receives the parsed user data.
 - Finally, the user's name is printed.
 
-**Note:** `response.json()` also returns a Promise. We'll understand how multiple `.then()` calls work together in the next file.
+**Important:** `fetch()` rejects for network errors, but HTTP error responses such as `404 Not Found` do not automatically reject the Promise. We need to check `response.ok` to handle those cases.
+
+We'll cover proper error handling in the next file.
 
 ---
 
